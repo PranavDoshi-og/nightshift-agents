@@ -16,7 +16,7 @@ from nightshift.state import CheckpointStore
 console = Console()
 
 
-def _cmd_run(args: argparse.Namespace) -> int:
+def _cmd_run(args: argparse.Namespace) -> None:
     if args.demo:
         state_root = (Path.cwd() / ".nightshift").resolve()
         demo_repo = prepare_demo_repo(state_root)
@@ -54,14 +54,13 @@ def _cmd_run(args: argparse.Namespace) -> int:
     console.print(f"[bold green]Done![/] Fixed {fixed}/{len(checkpoint.results)} issue(s).")
     console.print(f"Markdown Report: [link=file://{md_path}]{md_path}[/link]")
     console.print(f"HTML Report:     [link=file://{html_path}]{html_path}[/link]")
-    return 0
 
 
-def _cmd_status(_args: argparse.Namespace) -> int:
+def _cmd_status(_args: argparse.Namespace) -> None:
     latest = CheckpointStore.load_latest((Path.cwd() / ".nightshift").resolve())
     if latest is None:
         console.print("[yellow]No NightShift checkpoints found yet.[/]")
-        return 0
+        return
 
     table = Table(title=f"Latest NightShift Run: {latest.run_id}")
     table.add_column("Issue Key")
@@ -71,7 +70,6 @@ def _cmd_status(_args: argparse.Namespace) -> int:
     for item in latest.results:
         table.add_row(item.issue.key, item.issue.severity.value, item.status.value, item.commit_sha or "-")
     console.print(table)
-    return 0
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -93,7 +91,8 @@ def main(argv: list[str] | None = None) -> int:
     status_p.set_defaults(func=_cmd_status)
 
     args = parser.parse_args(argv)
-    return args.func(args)
+    args.func(args)
+    return 0
 
 
 if __name__ == "__main__":
