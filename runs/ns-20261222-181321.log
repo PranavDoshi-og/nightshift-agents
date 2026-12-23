@@ -1,0 +1,75 @@
+[2026-12-22 12:43:21 UTC] [WatchLoop] Starting overnight cycle 1
+[2026-12-22 12:43:22 UTC] [Orchestrator] Started new run ns-20261222-181321 on branch nightshift/2026-12-22
+[2026-12-22 12:43:23 UTC] [ScoutAgent] Queued 1 issue(s) (baseline gate=OK)
+[2026-12-22 12:43:23 UTC] [BuilderAgent] Applying fix for AaKdweJQZii3LOorV_qj (attempt 1)
+[2026-12-22 12:43:25 UTC] [BuilderAgent] Applying fix for AaKdweJQZii3LOorV_qj (attempt 2)
+[2026-12-22 12:43:28 UTC] [BuilderAgent] Applying fix for AaKdweJQZii3LOorV_qj (attempt 3)
+[2026-12-22 12:43:31 UTC] [GuardianAgent] ESCALATED AaKdweJQZii3LOorV_qj: error: no provider is configured
+[2026-12-22 12:43:31 UTC] [ChroniclerAgent] Wrote reports morning-report-2026-12-22.md and morning-report-2026-12-22.html
+[2026-12-22 12:43:31 UTC] [WatchLoop] Sleeping 1800s until next poll
+[2026-12-22 13:13:31 UTC] [WatchLoop] Starting overnight cycle 2
+[2026-12-22 13:13:33 UTC] [Orchestrator] Resumed run ns-20261222-181321 from checkpoint (1 completed, skipping finished steps)
+[2026-12-22 13:13:33 UTC] [ScoutAgent] Queued 1 issue(s) (baseline gate=OK)
+[2026-12-22 13:13:33 UTC] [Orchestrator] Skipping already-completed AaKdweJQZii3LOorV_qj
+[2026-12-22 13:13:34 UTC] [ChroniclerAgent] Wrote reports morning-report-2026-12-22.md and morning-report-2026-12-22.html
+[2026-12-22 13:13:34 UTC] [WatchLoop] Sleeping 1800s until next poll
+[2026-12-22 13:43:34 UTC] [WatchLoop] Starting overnight cycle 3
+[2026-12-22 13:43:36 UTC] [Orchestrator] Resumed run ns-20261222-181321 from checkpoint (1 completed, skipping finished steps)
+[2026-12-22 13:43:36 UTC] [ScoutAgent] Queued 1 issue(s) (baseline gate=OK)
+[2026-12-22 13:43:36 UTC] [Orchestrator] Skipping already-completed AaKdweJQZii3LOorV_qj
+[2026-12-22 13:43:37 UTC] [ChroniclerAgent] Wrote reports morning-report-2026-12-22.md and morning-report-2026-12-22.html
+[2026-12-22 13:43:37 UTC] [WatchLoop] Sleeping 1800s until next poll
+[2026-12-22 14:13:37 UTC] [WatchLoop] Starting overnight cycle 4
+[2026-12-22 14:13:39 UTC] [Orchestrator] Resumed run ns-20261222-181321 from checkpoint (1 completed, skipping finished steps)
+[2026-12-22 14:13:40 UTC] [ScoutAgent] Queued 1 issue(s) (baseline gate=OK)
+[2026-12-22 14:13:40 UTC] [Orchestrator] Skipping already-completed AaKdweJQZii3LOorV_qj
+[2026-12-22 14:13:42 UTC] [ChroniclerAgent] Wrote reports morning-report-2026-12-22.md and morning-report-2026-12-22.html
+[2026-12-22 14:13:42 UTC] [WatchLoop] Sleeping 1800s until next poll
+[2026-12-22 14:43:42 UTC] [WatchLoop] Starting overnight cycle 5
+[2026-12-22 14:43:43 UTC] [Orchestrator] Resumed run ns-20261222-181321 from checkpoint (1 completed, skipping finished steps)
+[2026-12-22 14:43:43 UTC] [ScoutAgent] Queued 1 issue(s) (baseline gate=OK)
+[2026-12-22 14:43:43 UTC] [Orchestrator] Skipping already-completed AaKdweJQZii3LOorV_qj
+[2026-12-22 14:43:44 UTC] [ChroniclerAgent] Wrote reports morning-report-2026-12-22.md and morning-report-2026-12-22.html
+[2026-12-22 14:43:44 UTC] [WatchLoop] Sleeping 1800s until next poll
+[2026-12-22 15:13:44 UTC] [WatchLoop] Starting overnight cycle 6
+[2026-12-22 15:13:46 UTC] [Orchestrator] Resumed run ns-20261222-181321 from checkpoint (1 completed, skipping finished steps)
+[2026-12-22 15:13:46 UTC] [ScoutAgent] Queued 1 issue(s) (baseline gate=OK)
+[2026-12-22 15:13:46 UTC] [Orchestrator] Skipping already-completed AaKdweJQZii3LOorV_qj
+[2026-12-22 15:13:47 UTC] [ChroniclerAgent] Wrote reports morning-report-2026-12-22.md and morning-report-2026-12-22.html
+[2026-12-22 15:13:47 UTC] [WatchLoop] Sleeping 1800s until next poll
+[2026-12-22 15:43:47 UTC] [WatchLoop] Starting overnight cycle 7
+[2026-12-22 15:43:48 UTC] [Orchestrator] Resumed run ns-20261222-181321 from checkpoint (1 completed, skipping finished steps)
+[2026-12-22 15:43:48 UTC] [ScoutAgent] Queued 1 issue(s) (baseline gate=OK)
+[2026-12-22 15:43:48 UTC] [Orchestrator] Skipping already-completed AaKdweJQZii3LOorV_qj
+[2026-12-22 15:43:49 UTC] [ChroniclerAgent] Wrote reports morning-report-2026-12-22.md and morning-report-2026-12-22.html
+[2026-12-22 15:43:49 UTC] [WatchLoop] Sleeping 1800s until next poll
+[2026-12-22 16:13:49 UTC] [WatchLoop] Starting overnight cycle 8
+[2026-12-22 16:13:51 UTC] [Orchestrator] Resumed run ns-20261222-181321 from checkpoint (1 completed, skipping finished steps)
+[2026-12-22 16:13:51 UTC] [ScoutAgent] Queued 1 issue(s) (baseline gate=OK)
+[2026-12-22 16:13:51 UTC] [Orchestrator] Skipping already-completed AaKdweJQZii3LOorV_qj
+[2026-12-22 16:13:52 UTC] [ChroniclerAgent] Wrote reports morning-report-2026-12-22.md and morning-report-2026-12-22.html
+[2026-12-22 16:13:52 UTC] [WatchLoop] Sleeping 1800s until next poll
+[2026-12-22 16:43:52 UTC] [WatchLoop] Starting overnight cycle 9
+[2026-12-22 16:43:53 UTC] [Orchestrator] Resumed run ns-20261222-181321 from checkpoint (1 completed, skipping finished steps)
+[2026-12-22 16:43:53 UTC] [ScoutAgent] Queued 1 issue(s) (baseline gate=OK)
+[2026-12-22 16:43:53 UTC] [Orchestrator] Skipping already-completed AaKdweJQZii3LOorV_qj
+[2026-12-22 16:43:54 UTC] [ChroniclerAgent] Wrote reports morning-report-2026-12-22.md and morning-report-2026-12-22.html
+[2026-12-22 16:43:54 UTC] [WatchLoop] Sleeping 1800s until next poll
+[2026-12-23 06:01:47 UTC] [WatchLoop] Starting overnight cycle 1
+[2026-12-23 06:01:52 UTC] [Orchestrator] Resumed run ns-20261222-181321 from checkpoint (1 completed, skipping finished steps)
+[2026-12-23 06:01:52 UTC] [ScoutAgent] Queued 1 issue(s) (baseline gate=OK)
+[2026-12-23 06:01:52 UTC] [Orchestrator] Skipping already-completed AaKdweJQZii3LOorV_qj
+[2026-12-23 06:01:54 UTC] [ChroniclerAgent] Wrote reports morning-report-2026-12-23.md and morning-report-2026-12-23.html
+[2026-12-23 06:01:54 UTC] [WatchLoop] Sleeping 1800s until next poll
+[2026-12-23 06:31:54 UTC] [WatchLoop] Starting overnight cycle 2
+[2026-12-23 06:31:56 UTC] [Orchestrator] Resumed run ns-20261222-181321 from checkpoint (1 completed, skipping finished steps)
+[2026-12-23 06:31:56 UTC] [ScoutAgent] Queued 1 issue(s) (baseline gate=OK)
+[2026-12-23 06:31:56 UTC] [Orchestrator] Skipping already-completed AaKdweJQZii3LOorV_qj
+[2026-12-23 06:31:57 UTC] [ChroniclerAgent] Wrote reports morning-report-2026-12-23.md and morning-report-2026-12-23.html
+[2026-12-23 06:31:57 UTC] [WatchLoop] Sleeping 1800s until next poll
+[2026-12-23 08:46:36 UTC] [WatchLoop] Starting overnight cycle 3
+[2026-12-23 08:46:39 UTC] [Orchestrator] Resumed run ns-20261222-181321 from checkpoint (1 completed, skipping finished steps)
+[2026-12-23 08:46:39 UTC] [ScoutAgent] Queued 1 issue(s) (baseline gate=OK)
+[2026-12-23 08:46:39 UTC] [Orchestrator] Skipping already-completed AaKdweJQZii3LOorV_qj
+[2026-12-23 08:46:43 UTC] [ChroniclerAgent] Wrote reports morning-report-2026-12-23.md and morning-report-2026-12-23.html
+[2026-12-23 08:46:43 UTC] [WatchLoop] Completed 2.0h overnight shift
