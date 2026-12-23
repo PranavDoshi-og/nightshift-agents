@@ -43,3 +43,8 @@ nightshift run --demo
 nightshift status
 pytest -v
 ```
+
+## AI Tools Used
+- **Tirion (Sonar)** — automated code remediation agent (`tirion --prompt`).
+- **Omega (Future AGI)** — agent tracing and orchestration (`omega-client` / `@future-agi/omega`).
+- **Antigravity (Gemini)** — assisted with scaffolding, test verification, and SonarQube issue cleanup.

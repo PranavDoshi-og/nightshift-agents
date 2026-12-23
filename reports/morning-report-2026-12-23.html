@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>NightShift Morning Report — ns-20261222-181321</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #0b1120; color: #e2e8f0; margin: 0; padding: 32px; }
+  .container { max-width: 1040px; margin: 0 auto; }
+  h1 { color: #38bdf8; margin-bottom: 4px; }
+  .meta { color: #94a3b8; font-size: 14px; margin-bottom: 24px; }
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 28px; }
+  .card { background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 16px; }
+  .card .label { font-size: 12px; text-transform: uppercase; color: #94a3b8; }
+  .card .val { font-size: 26px; font-weight: 700; margin-top: 6px; color: #f8fafc; }
+  table { width: 100%; border-collapse: collapse; background: #1e293b; border-radius: 10px; overflow: hidden; }
+  th, td { padding: 12px 14px; text-align: left; border-bottom: 1px solid #334155; font-size: 14px; vertical-align: top; }
+  th { background: #0f172a; color: #94a3b8; font-size: 12px; text-transform: uppercase; }
+  .badge { padding: 3px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; color: #0b1120; }
+  .note { color: #94a3b8; font-size: 12px; margin-top: 4px; }
+  code { background: #0f172a; padding: 2px 6px; border-radius: 4px; font-size: 12px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>NightShift Morning Report</h1>
+  <div class="meta">Run <code>ns-20261222-181321</code> &bull; Branch <code>nightshift/2026-12-22</code> &bull; Duration 6.8s</div>
+  <div class="grid">
+    <div class="card"><div class="label">Fixed &amp; Verified</div><div class="val">0 / 1</div></div>
+    <div class="card"><div class="label">Needs Review</div><div class="val">1</div></div>
+    <div class="card"><div class="label">Bugs (Before &rarr; After)</div><div class="val">0 &rarr; 0</div></div>
+    <div class="card"><div class="label">Quality Gate</div><div class="val">OK &rarr; OK</div></div>
+  </div>
+  <table>
+    <thead><tr><th>Status</th><th>Issue</th><th>Severity</th><th>File</th><th>Details</th><th>Commit</th></tr></thead>
+    <tbody><tr><td><span class='badge' style='background:#ef4444'>FAILED</span></td><td><code>AaKdweJQZii3LOorV_qj</code></td><td>MAJOR</td><td><code>pyproject.toml</code></td><td>Dependency versions are not predictable if the lock file (uv.lock, poetry.lock, pdm.lock, pylock.toml or a fully pinned requirements.txt) is missing.<div class='note'>error: no provider is configured
+  cause: choose primary credentials in this Provider profile&#x27;s Authentication settings
+  next: store a key with `tirion auth set &lt;provider&gt;`, or select the variable that holds it in the profile&#x27;s authentication.primary</div></td><td><code>-</code></td></tr></tbody>
+  </table>
+</div>
+</body>
+</html>
